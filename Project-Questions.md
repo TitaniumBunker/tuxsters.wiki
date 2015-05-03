@@ -48,19 +48,19 @@ To accomplish this the following apache configuration file had to be configured 
 ***
 
 * Time limit for videos - Maximum time limit?
-** If we have films that are going to be judged - then if they re all over an hour long, then we could be looking at the best part of 4 hours just watching films.  That could be  big ask for a judge.  Suggest that a maximum time limit of 20 minutes?
+  * If we have films that are going to be judged - then if they re all over an hour long, then we could be looking at the best part of 4 hours just watching films.  That could be  big ask for a judge.  Suggest that a maximum time limit of 20 minutes?
 * Time limit to be handed in - before OggCamp
 * How long should someone have to produce a film?  
 * How will the event be advertised  on podcasts / in linux format
-** Arrange for Tuxsters to be advertised on Linux Outlaws
-** Arrange for Tuxsters to be advertised on UUPC 
-** Arrange for Tuxsters to be advertised in Lunx Format (Community page - Les Pounder) 
+  * Arrange for Tuxsters to be advertised on Linux Outlaws
+  * Arrange for Tuxsters to be advertised on UUPC 
+  * Arrange for Tuxsters to be advertised in Lunx Format (Community page - Les Pounder) 
 * Where will the event be advertised
-** See above
+  * See above
 * How long to judge
-** How long will the community have to judge
+  * How long will the community have to judge
 * Who will judge
-** Judging will be performed by the community - however you cannot judge your own film.
+  * Judging will be performed by the community - however you cannot judge your own film.
 * How to present results
   * Show all films?
 * Categories / Themes
