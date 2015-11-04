@@ -1,14 +1,17 @@
 Tuxsters is based on Composer and Laravel - these instructions are Linux (ubuntu) related.
 
 so - first up : Install php
- sudo apt-get install php5-cli
+
+    sudo apt-get install php5-cli
+    sudo apt-get install php5-mcrypt
 
 now install composer : 
 
- curl -sS https://getcomposer.org/installer | php
+    curl -sS https://getcomposer.org/installer | php
 
-to make it globally accessible, you can move Composer to /use/local/bin 
- sudo mv composer.phar /usr/local/bin/composer
+to make it globally accessible, you can move Composer to /use/local/bin
+ 
+    sudo mv composer.phar /usr/local/bin/composer
 
 meaning that commands can be run by issuing composer, rather than composer.phar
 
