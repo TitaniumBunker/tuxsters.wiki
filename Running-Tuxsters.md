@@ -4,6 +4,7 @@ so - first up : Install php
 
     sudo apt-get install php5-cli
     sudo apt-get install php5-mcrypt
+    sudo php5enmod mcrypt
 
 now install composer : 
 
