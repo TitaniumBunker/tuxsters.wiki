@@ -5,6 +5,7 @@ so - first up : Install php
     sudo apt-get install php5-cli
     sudo apt-get install php5-mcrypt
     sudo php5enmod mcrypt
+    sudo apt-get install -y php5-sqlite
 
 now install composer : 
 
@@ -15,4 +16,3 @@ to make it globally accessible, you can move Composer to /use/local/bin
     sudo mv composer.phar /usr/local/bin/composer
 
 meaning that commands can be run by issuing composer, rather than composer.phar
-
