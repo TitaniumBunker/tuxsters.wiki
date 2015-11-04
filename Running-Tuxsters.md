@@ -6,6 +6,7 @@ so - first up : Install php
     sudo apt-get install php5-mcrypt
     sudo php5enmod mcrypt
     sudo apt-get install -y php5-sqlite
+    sudo apt-get install sqlite3
 
 now install composer : 
 
