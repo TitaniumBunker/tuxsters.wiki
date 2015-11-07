@@ -9,8 +9,9 @@ Well after extensive research, I found that most trophies (excluding the elabora
 
 [![Building a trophy - Trophykits.com](http://img.youtube.com/vi/8hb7qeKB8HU/0.jpg)](https://www.youtube.com/watch?v=8hb7qeKB8HU "Building a trophy - Trophykits.com")
 
+So - anyway the thing to take away from the video is that trophies are basically things bolted onto a threaded rod, and that the rod ends with a nut.  The nut in question is a 1/4" 20TPI hex nut, and the threaded rod in question is also of a 1/4", but can be of any length required.
 
-
+Various retailers out there sell these - 
 
 
 [http://www.trophykits.com/parts-hardware-threaded-trophy-rods.asp]
